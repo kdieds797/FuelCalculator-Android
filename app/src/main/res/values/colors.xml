@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Цвета для СВЕТЛОЙ темы -->
+    <color name="bg_main">#F5F7FA</color>
+    <color name="bg_panel">#FFFFFF</color>
+    <color name="card">#FFFFFF</color>
+    <color name="card_border">#E0E4EB</color>
+    <color name="accent">#00AA8C</color>
+    <color name="accent_secondary">#00B4FF</color>
+    <color name="text_primary">#12161D</color>
+    <color name="text_muted">#5A6879</color>
+    <color name="text_footer">#8C97A6</color>
+    <color name="warning">#FF8C00</color>
+    <color name="divider">#E0E4EB</color>
+    <color name="btn_secondary_tint">#EEF1F5</color>
+</resources>

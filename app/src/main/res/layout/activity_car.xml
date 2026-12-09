@@ -1,0 +1,143 @@
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101820"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="45dp"
+            android:text="← НАЗАД"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#263746"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ВЫБОР АВТОМОБИЛЯ"
+            android:textColor="#FFFFFF"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="30dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Выберите марку и модель вашего автомобиля"
+            android:textColor="#AAB4BE"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="30dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="МАРКА АВТОМОБИЛЯ"
+            android:textColor="#00B4FF"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerBrand"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:backgroundTint="#00B4FF"
+            android:spinnerMode="dropdown"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="МОДЕЛЬ АВТОМОБИЛЯ"
+            android:textColor="#00B4FF"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="8dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerModel"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:backgroundTint="#00B4FF"
+            android:spinnerMode="dropdown"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ХАРАКТЕРИСТИКИ АВТОМОБИЛЯ"
+            android:textColor="#00B4FF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:layout_marginTop="35dp"
+            android:layout_marginBottom="15dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#1B2A36"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/txtFuel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Тип топлива:"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp"
+                android:layout_marginBottom="18dp"/>
+
+            <TextView
+                android:id="@+id/txtConsumption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Средний расход:"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp"
+                android:layout_marginBottom="18dp"/>
+
+            <TextView
+                android:id="@+id/txtTank"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Объём бака:"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Характеристики ориентировочные. Их можно будет изменить в параметрах поездки."
+            android:textColor="#8293A0"
+            android:textSize="12sp"
+            android:layout_marginTop="15dp"/>
+
+        <Button
+            android:id="@+id/btnContinue"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="ПРОДОЛЖИТЬ"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:backgroundTint="#007DBA"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
